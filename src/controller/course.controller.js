@@ -2,7 +2,14 @@ const express = require('express')
 const { getCourseById, getCourses, createCourse, updateCourse, deleteCourse } = require('../service/course.service')
 const { SuccessType } = require('../exceptions/exceptions.type');
 
-const route = express.Router()
+const route = express.Router();
+console.log();
+console.log();
+console.log();
+console.log();
+console.log();
+console.log();
+
 
 route.get('/', (req, res) => {
     try {

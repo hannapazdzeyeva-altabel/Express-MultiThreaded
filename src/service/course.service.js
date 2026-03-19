@@ -5,6 +5,9 @@ const uuid = require('uuid');
 
 const path = './storage/storage.json'
 
+console.log();
+
+
 function getCourses() {
     const storage = JSON.parse(readFileSync(path));
     if (!storage.length) throw new HttpException(404, ExceptionType.DB_COURSES_NOT_FOUND);
