@@ -4,6 +4,8 @@ const course = require('./controller/course.controller')
 
 const app = express()
 
+console.log();
+
 app.use(bodyParser.json())
 app.use('/course', course)
 app.use((er, erq, res, next) => res.send(er.message))
